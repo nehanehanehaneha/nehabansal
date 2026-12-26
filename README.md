@@ -22,6 +22,5 @@ The log contains prompt inputs and ChatGPT outputs for:
 
 ## Loom Video Demonstration
 
-[Watch the presentation](PASTE_LOOM_LINK_HERE)
-
+https://www.loom.com/share/f716ea616c88430397a2f3fc52e14beb
 The video demonstrates ChatGPT workspace verification, a self-introduction and live execution of the text summarization prompt.
